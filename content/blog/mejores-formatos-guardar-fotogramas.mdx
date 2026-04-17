@@ -1,0 +1,135 @@
+---
+title: "PNG vs JPEG: Mejor Formato para Guardar Fotogramas de Video"
+description: "Comparativa completa entre PNG y JPEG para guardar fotogramas extraidos de video. Descubre cual es el mejor formato segun tu caso de uso."
+date: "2026-04-13"
+category: "guias"
+tags: ["png", "jpeg", "formatos", "calidad", "comparativa"]
+featured: false
+---
+
+## La Decision mas Importante al Extraer Fotogramas
+
+Cuando extraes fotogramas de un video, la primera decision critica es elegir el formato de salida: **PNG** o **JPEG**. Esta decision afecta directamente a:
+
+- La calidad visual de los fotogramas
+- El tamano de los archivos resultantes
+- La velocidad de descarga
+- La utilidad final de las imagenes
+
+En esta guia te explicamos exactamente cuando usar cada formato.
+
+## PNG: Calidad Sin Compromisos
+
+### Como Funciona PNG
+
+PNG (Portable Network Graphics) es un formato de **compresion sin perdida**. Esto significa que cada pixel del fotograma original se preserva exactamente en el archivo guardado. No se pierde ningun dato.
+
+### Ventajas de PNG
+
+- **Calidad perfecta**: El fotograma guardado es identico al original
+- **Sin artefactos**: No aparecen manchas ni bloques de compresion
+- **Transparencia**: Soporta canal alfa (aunque raramente necesario en fotogramas)
+- **Ideal para edicion**: Puedes editar sin acumular perdida de calidad
+
+### Desventajas de PNG
+
+- **Tamano grande**: Un fotograma 1080p en PNG puede pesar 2-5 MB
+- **Descarga lenta**: Al extraer cientos de fotogramas, el ZIP sera significativamente mayor
+- **Almacenamiento**: Necesitaras mas espacio en disco
+
+### Cuando Usar PNG
+
+- Necesitas la maxima calidad posible
+- Vas a editar los fotogramas en Photoshop u otro editor
+- Extraes pocos fotogramas (menos de 50)
+- La calidad es mas importante que el espacio
+
+## JPEG: Equilibrio Inteligente
+
+### Como Funciona JPEG
+
+JPEG (Joint Photographic Experts Group) usa **compresion con perdida**. Analiza la imagen y descarta informacion visual que el ojo humano apenas percibe, reduciendo drasticamente el tamano del archivo.
+
+### Ventajas de JPEG
+
+- **Archivos ligeros**: Un fotograma 1080p puede pesar solo 100-300 KB
+- **Descarga rapida**: Ideal para extraer cientos o miles de fotogramas
+- **Compatibilidad universal**: Funciona en cualquier dispositivo y software
+- **Calidad ajustable**: Puedes encontrar tu equilibrio perfecto
+
+### Desventajas de JPEG
+
+- **Perdida de calidad**: Siempre hay cierta degradacion
+- **Artefactos de compresion**: Pueden aparecer bloques en compresion agresiva
+- **Sin transparencia**: No soporta canal alfa
+- **Degradacion acumulativa**: Cada re-guardado pierde mas calidad
+
+### Cuando Usar JPEG
+
+- Extraes muchos fotogramas (mas de 100)
+- Los fotogramas son para referencia visual, no edicion final
+- Necesitas compartir archivos rapidamente
+- El espacio de almacenamiento es limitado
+
+## Comparativa Directa
+
+| Caracteristica | PNG | JPEG (95%) | JPEG (80%) |
+|---------------|-----|-----------|-----------|
+| Calidad visual | Perfecta | Casi perfecta | Buena |
+| Tamano 1080p | ~3 MB | ~400 KB | ~150 KB |
+| Tamano 4K | ~12 MB | ~1.5 MB | ~500 KB |
+| Velocidad extraccion | Normal | Rapida | Muy rapida |
+| Edicion posterior | Excelente | Buena | Aceptable |
+| Artefactos | Ninguno | Minimos | Visibles en zoom |
+
+## Niveles de Calidad JPEG
+
+Video to Frame te permite ajustar la calidad JPEG del 10% al 100%. Aqui va una guia practica:
+
+### JPEG 95-100%: Casi Indistinguible de PNG
+
+- Calidad practicamente perfecta
+- Tamano reducido al 10-20% del PNG equivalente
+- **Recomendado para**: Uso profesional, impresion, portfolios
+
+### JPEG 80-90%: El Punto Dulce
+
+- Excelente calidad para uso general
+- Tamano muy reducido
+- **Recomendado para**: Redes sociales, blogs, presentaciones
+
+### JPEG 50-70%: Funcional
+
+- Calidad aceptable, artefactos visibles en zoom
+- Archivos muy ligeros
+- **Recomendado para**: Thumbnails, previsualizaciones, referencias rapidas
+
+### JPEG 10-40%: Solo para Preview
+
+- Calidad baja con artefactos evidentes
+- Archivos minimos
+- **Recomendado para**: Solo como miniaturas o indices visuales
+
+## Nuestra Recomendacion
+
+Para la mayoria de usuarios, recomendamos:
+
+1. **Si extraes menos de 50 fotogramas**: Usa **PNG**. La diferencia de tamano es manejable y tienes maxima calidad.
+
+2. **Si extraes 50-500 fotogramas**: Usa **JPEG al 95%**. Calidad casi identica a PNG con una fraccion del tamano.
+
+3. **Si extraes mas de 500 fotogramas**: Usa **JPEG al 85%**. Excelente equilibrio para descargas masivas.
+
+## Como Elegir en Video to Frame
+
+1. Abre la [herramienta de extraccion](/app)
+2. Sube tu video
+3. En los controles de extraccion, selecciona el formato (PNG o JPEG)
+4. Si eliges JPEG, ajusta el deslizador de calidad
+5. Extrae y descarga
+
+Es asi de simple. Y recuerda: todo se procesa en tu navegador, asi que puedes experimentar con diferentes configuraciones sin preocuparte por la privacidad de tus videos.
+
+---
+
+¿Quieres aprender mas? Lee nuestra [guia completa de extraccion de fotogramas](/blog/guia-completa-extraer-fotogramas-video) o [empieza a extraer fotogramas ahora](/app).

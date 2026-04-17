@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "slug": "videoframe",
+      "name": "Video to Frame",
+      "description": "Extractor de fotogramas de video online",
+      "url": "https://videotoframe.com",
+      "category": "video",
+      "status": "live"
+    }
+  ]
+}
